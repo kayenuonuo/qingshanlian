@@ -1,0 +1,17 @@
+# Ren'Py generated files
+game/cache/
+game/saves/
+game/*.rpyc
+game/*.rpyb
+game/tl/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+log.txt
+
+# Editor backups
+*.bak
+*~
